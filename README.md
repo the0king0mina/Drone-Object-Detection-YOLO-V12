@@ -1,0 +1,76 @@
+# 🛩️ Real-Time Drone Detection using YOLOv12
+
+![Drone Detection Banner](https://miro.medium.com/v2/resize:fit:1200/1*3R8J0pX1mK4Hzz6XcM1wqw.jpeg)
+
+## 📖 Overview
+This project demonstrates a **real-time drone detection system** built using the latest **YOLOv12** model from Ultralytics.  
+It can detect and track drones from both **live feeds** and **recorded videos**, providing accurate bounding boxes and confidence scores.
+
+---
+
+## 🚀 Features
+- Real-time drone detection using YOLOv12  
+- Custom-trained model for enhanced drone recognition  
+- Adjustable confidence and IoU thresholds  
+- Supports CPU and GPU (CUDA) inference  
+- Automatic video output saving  
+
+---
+
+## 📁 Project Structure
+```bash
+Drone-Detection-YOLOv12/
+├── Dron Detection YOLO V12.ipynb     # Main notebook for training/testing
+├── droneapp.py                       # YOLOv12 inference script
+├── Screenshots/                      # Result screenshots
+├── Test_Videos/                      # Input video samples
+├── README.md                         # Documentation
+└── requirements.txt                  # Dependencies
+```
+
+---
+
+## ⚙️ How to Run
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/YourUsername/Drone-Detection-YOLOv12.git
+   cd Drone-Detection-YOLOv12
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run inference on a video**
+   ```bash
+   python droneapp.py
+   ```
+
+4. **View results**
+   The processed video will be saved in your `output_project` folder.
+
+---
+
+## 🧠 Model Info
+- **Architecture:** YOLOv12  
+- **Framework:** Ultralytics  
+- **Training Dataset:** Custom drone dataset  
+- **Use Case:** Drone detection in surveillance, defense, and airspace monitoring.
+
+
+---
+
+
+---
+
+## 👨‍💻 Author
+**Mina Nabil**  
+💼 AI & Computer Vision Engineer  
+📧 [Your Email or Portfolio Link]
+
+---
+
+## 🌟 Acknowledgements
+- [Ultralytics YOLOv12](https://github.com/ultralytics/ultralytics)
+- [PyTorch](https://pytorch.org)
