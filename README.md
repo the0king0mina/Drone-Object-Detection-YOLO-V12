@@ -1,6 +1,6 @@
 # 🛩️ Real-Time Drone Detection using YOLOv12
 
-![Drone Detection Banner](https://miro.medium.com/v2/resize:fit:1200/1*3R8J0pX1mK4Hzz6XcM1wqw.jpeg)
+![Drone Detection Banner](https://github.com/<MinaNabil>/Drone-Detection-YOLOv12/blob/main/Screenshots/banner.png?raw=true)
 
 ## 📖 Overview
 This project demonstrates a **real-time drone detection system** built using the latest **YOLOv12** model from Ultralytics.  
