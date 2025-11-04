@@ -67,7 +67,7 @@ Drone-Detection-YOLOv12/
 ## 👨‍💻 Author
 **Mina Nabil**  
 💼 AI & Computer Vision Engineer  
-📧 [Your Email or Portfolio Link]
+📧 [https://www.kaggle.com/minanabil11111212]
 
 ---
 
